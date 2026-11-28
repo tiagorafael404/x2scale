@@ -576,7 +576,10 @@ body {
     }
 }
 
+.part1 .profile-pic:hover{
 
+
+}
 
 .part1 .profile-pic{
     height: 90%;
@@ -2024,8 +2027,7 @@ body {
     }
 
 
-.wavee{
-    display: none;
+.wave{
     height: 80px;
     width: 100vw;
     position: absolute;
@@ -2453,10 +2455,7 @@ body {
 
 }
 
-.skills{
-    display: none;
-}
-
+.skills
 
 .code-skills{
         width: 100%;
@@ -2465,7 +2464,6 @@ body {
         margin: auto;
         position: relative;
         margin: 20 auto auto auto;
-        display: none;
 }
 
 .code-skills .title{
