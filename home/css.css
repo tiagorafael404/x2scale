@@ -2463,6 +2463,7 @@ body {
         margin: auto;
         position: relative;
         margin: 20 auto auto auto;
+        display: none;
 }
 
 .code-skills .title{
