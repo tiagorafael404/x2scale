@@ -1600,16 +1600,6 @@ body {
 
  
 
-    .mypage {
-        display: inherit;
-        height: inherit;
-        margin: auto;
-        width: 100%;
-        padding: 0px;
-        flex-direction: inherit;
-        justify-content: inherit;
-    }
-
     .introducion{
         display: flex;
         flex-direction: column;
