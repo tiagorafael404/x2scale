@@ -1998,18 +1998,6 @@ body {
 
     }
 
-.wave{
-    height: 50px;
-    width: 100vw;
-    position: absolute;
-    background-image: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%201200%20200%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20preserveAspectRatio%3D%22none%22%3E%0A%20%20%3Cpath%20d%3D%22M%200%20200%20L%200%20100%20Q%200%20100%2060%20102.93892626146237%20Q%20120%20105.87785252292473%20180%20107.69420884293814%20Q%20240%20109.51056516295154%20300%20109.51056516295154%20Q%20360%20109.51056516295154%20420%20107.69420884293814%20Q%20480%20105.87785252292473%20540%20102.93892626146237%20Q%20600%20100%20660%2097.06107373853763%20Q%20720%2094.12214747707527%20780%2092.30579115706186%20Q%20840%2090.48943483704846%20900%2090.48943483704846%20Q%20960%2090.48943483704846%201020%2092.30579115706186%20Q%201080%2094.12214747707526%201140%2097.06107373853763%20L%201200%20100%20L%201200%20200%20Z%22%20fill%3D%22%23292f5e%22%20%2F%3E%0A%3C%2Fsvg%3E");
-    background-repeat: repeat-x;
-    background-size: 100% 50px;
-    background-position: bottom;
-    animation: wave-move 8s linear infinite;
-    top: 440px;
-
-}
 
 
 @keyframes wave-move {
@@ -2039,14 +2027,29 @@ body {
     }
 
 
+.wave{
+    height: 80px;
+    width: 100vw;
+    position: absolute;
+    background-image: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%201200%20200%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20preserveAspectRatio%3D%22none%22%3E%0A%20%20%3Cpath%20d%3D%22M%200%20200%20L%200%20100%20Q%200%20100%2060%20102.93892626146237%20Q%20120%20105.87785252292473%20180%20107.69420884293814%20Q%20240%20109.51056516295154%20300%20109.51056516295154%20Q%20360%20109.51056516295154%20420%20107.69420884293814%20Q%20480%20105.87785252292473%20540%20102.93892626146237%20Q%20600%20100%20660%2097.06107373853763%20Q%20720%2094.12214747707527%20780%2092.30579115706186%20Q%20840%2090.48943483704846%20900%2090.48943483704846%20Q%20960%2090.48943483704846%201020%2092.30579115706186%20Q%201080%2094.12214747707526%201140%2097.06107373853763%20L%201200%20100%20L%201200%20200%20Z%22%20fill%3D%22%23292f5e%22%20%2F%3E%0A%3C%2Fsvg%3E");
+    background-repeat: repeat-x;
+    background-size: 100% 80px;
+    background-position: bottom;
+    animation: wave-move 8s linear infinite;
+    top: 458px;
+    z-index: -11111;
+
+}
+
+
 .fw{
     width: 100%;
     height: auto;
     background-color: #292f5e;
     display: flex;
     flex-direction: column;
-    margin: 20 auto auto auto;
-    
+    margin: 40 auto auto auto;
+    border-bottom: 3px var(--muted) solid;
     
 }
 
@@ -2066,7 +2069,7 @@ body {
 
 .fw .title a{
     color: #fff;
-    font-size: 30;
+    font-size: 35;
     font-weight: bold;
     font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     text-shadow: 3px 3px 1px #000000;
@@ -2459,6 +2462,19 @@ body {
         text-transform: none;
         margin: auto;
         position: relative;
+        margin: 20 auto auto auto;
+}
+
+.code-skills .title{
+    color: #fff;
+    font-size: 30;
+    font-weight: bold;
+    font-family:  ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    text-shadow: 3px 3px 1px #000000;
+    margin: 0 auto 20 auto;
+    width: 70%;
+    align-content: center;
+    text-align: center;
 }
 
 .code-skills ul{
