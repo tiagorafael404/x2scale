@@ -2038,6 +2038,7 @@ body {
     animation: wave-move 8s linear infinite;
     top: 458px;
     z-index: -11111;
+    display: none;
 
 }
 
