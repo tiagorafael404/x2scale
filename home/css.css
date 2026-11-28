@@ -2443,7 +2443,10 @@ body {
 
 }
 
-.skills
+.skills{
+    width: 100%;
+    height: auto;
+}
 
 .code-skills{
         width: 100%;
