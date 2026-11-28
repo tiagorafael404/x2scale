@@ -27,20 +27,15 @@ html {
 body {
 
     width: 100vw;
-    min-width: 0;
-    margin: 0;
-    color: var(--text);
-    background-color: var(--background);
-    background-image:
-        radial-gradient(ellipse at 50% 23%, rgba(76, 11, 22, 0.3), transparent 34rem),
-        linear-gradient(rgba(105, 142, 163, 0.055) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(105, 142, 163, 0.055) 1px, transparent 1px);
-    background-size: auto, 72px 72px, 72px 72px;
-    background-attachment: fixed;
-    font-family: var(--mono);
-    font-size: 13px;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
+    width-max: 10vw;
+    margin: 1 auto auto auto;
+      background-color: #0a0a0a;
+
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 2px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 2px, transparent 1px);
+
+  background-size: 60px 60px;
 }
 
 *{
