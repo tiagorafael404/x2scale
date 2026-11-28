@@ -2027,7 +2027,8 @@ body {
     }
 
 
-.wave{
+.wavee{
+    display: none;
     height: 80px;
     width: 100vw;
     position: absolute;
@@ -2038,7 +2039,6 @@ body {
     animation: wave-move 8s linear infinite;
     top: 458px;
     z-index: -11111;
-    display: none;
 
 }
 
@@ -2454,6 +2454,10 @@ body {
     background: linear-gradient(180deg, rgb(20, 31, 91) 0%, rgba(15,20,41,1) 21%, rgba(10, 10, 10, 0) 39%, rgba(17, 17, 17, 0) 75%, rgba(24, 24, 24, 0) 100%);
     position: relative;
 
+}
+
+.skills{
+    display: none;
 }
 
 
