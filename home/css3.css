@@ -2417,32 +2417,39 @@ body {
 }
 
 .code-skills ul li ul.tools li.html .tool-image{
+    background-image: url("images/html.png");
     background-size: 124%;
 }
 
 .code-skills ul li ul.tools li.css .tool-image{
+    background-image: url("images/css.png");
 }
 
 .code-skills ul li ul.tools li.javascript .tool-image{
+    background-image: url("images/javascript.png");
     background-size: 131%;
 
 }
 
 .code-skills ul li ul.tools li.firebase .tool-image{
+    background-image: url("images/firebase.png");
 
 }
 
 .code-skills ul li ul.tools li.cloudflare .tool-image{
+    background-image: url("images/cloudflare.png");
 
 }
 
 .code-skills ul li ul.tools li.json .tool-image{
+    background-image: url("images/json.png");
     filter: invert(1);
 
 
 }
 
 .code-skills ul li ul.tools li.stripe .tool-image{
+    background-image: url("images/stripe.png");
 
 }
 
