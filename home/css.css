@@ -2227,7 +2227,7 @@ body {
     height: auto;
     width: 95%;
     background-color: rgb(17, 16, 31);
-    margin: 70px auto 250px auto;
+    margin: 50px auto 20px auto;
     justify-content: center;
     justify-items: center;
     display: flex;
@@ -2314,7 +2314,7 @@ body {
 }
 
 .contact-header{
-    height: 80px;
+    height: auto;
     width: 100%;
     justify-content: space-between;
     justify-items: center;
@@ -2323,30 +2323,25 @@ body {
     align-content: center;
     align-self: center;
     text-align: center;
-    position: relative;
-    display: block;
+    display: flex;
     margin: 15 auto 0 auto;
 }
 
 .contact .close{
-    aspect-ratio: 1;
-    height: 100%;
-    margin: auto 10 auto auto;
+    height: auto;
+    width: 80px;
+    margin: 0 0 auto auto;
     justify-self: right;
     align-self: center;
-    
-    position: absolute;
     display: flex;
     padding: 0px;
 
 }
 
 .contact .space{
-    display: none;
-    width: 20px;
+    width: 80px;
     height: 20px;
-    margin: auto auto auto 30;
-    background-color: blue;
+    margin: auto auto 0 0;
 }
 
 .contact .title{
@@ -2354,7 +2349,6 @@ body {
     height: auto;
     display: flex;
     flex-direction: column;
-    position: absolute;
     align-self: center;
 
 }
@@ -2408,13 +2402,13 @@ body {
     text-align: center;
     aspect-ratio: 1;
     height: 40px;
-    margin: 0 10 auto auto;
+    margin: 0 20 auto auto;
 }
 
 
 .contact-more{
 
-    margin: 0 auto 20 auto;
+    margin: 0 auto 10 auto;
 
 }
 
@@ -2426,7 +2420,7 @@ body {
 
 .contact-phone{
 
-    margin: 0 auto 10 auto;
+    margin: 0 auto 8 auto;
     text-align: center;
 
 }
